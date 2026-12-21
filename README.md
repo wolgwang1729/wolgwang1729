@@ -1,6 +1,9 @@
 ![MasterHead](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)
 <h1 align="center">Hi 👋, I'm Mayank Yadav</h1>
-<h3 align="center">I am a nerd.</h3>
+<h3 align="center">
+  I am a nerd.
+  <img src="https://i.pinimg.com/originals/76/54/d2/7654d211cfc531e5fa1831a79537a71d.gif" width="35" align="absmiddle" alt="🤓">
+</h3>
 
 - I'm a **Bitshala Fellow** and **Summer of Bitcoin 2026** alumnus working on embedded security for [SeedSigner](https://github.com/SeedSigner)
   
