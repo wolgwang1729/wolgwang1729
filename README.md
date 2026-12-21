@@ -2,7 +2,9 @@
 <h1 align="center">Hi 👋, I'm Mayank Yadav</h1>
 <h3 align="center">I am a nerd.</h3>
 
-- 🌱 I'm currently grinding **DSA.**
+- I'm a **Bitshala Fellow** and **Summer of Bitcoin 2026** alumnus working on embedded security for [SeedSigner](https://github.com/SeedSigner)
+  
+- 🌱 I'm still grinding **DSA** and occasionally touching grass
 
 - 🎯 I'm Looking for **Winter Internship 2027** opportunities  
 
